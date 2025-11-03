@@ -1,0 +1,8 @@
+{
+    "name": "iutnc/deefy",
+    "autoload": {
+        "psr-4": {
+            "iutnc\\deefy\\": "src/"
+        }
+    }
+}
